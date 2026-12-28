@@ -1,0 +1,6 @@
+load.c
+draw.c
+view.c
+title.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_copy.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_fill.c
