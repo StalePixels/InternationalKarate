@@ -4,6 +4,16 @@ A mod for the ZX Spectrum Next of the 1985 Spectrum game International Karate, b
 
 <img src="docs/screenshots/title.png" width="256" height="192" alt="The loading screen with the big red letters KARATE"> <img src="docs/screenshots/sydney.png" width="256" height="192" alt="A flying kick at the harbour of Sydney"> <img src="docs/screenshots/japan.png" width="256" height="192" alt="A hit in the garden with the pagoda, and the judge says POINT">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [International Karate Enhancer](https://spun.nextbestnetwork.com/catalogue/x54f9m). On a Next with SPUN:
+
+```
+.spun get x54f9m
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/x54f9m/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/international_karate](https://www.stalepixels.com/dev/spooge/international_karate/).
+
 ## Start it
 
 Open `InternationalKarate.nex` in the NextZXOS Browser. The first run downloads the original disk image through the Next's WiFi and saves it as `International Karate.dsk`, beside the NEX. Later runs need no network. You can also put the file there yourself. It must be 194816 bytes with CRC32 `7321DCB7`. The program checks it at each start, and never writes over a file that is on the card.
